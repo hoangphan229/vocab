@@ -9,7 +9,7 @@ export function Header() {
       </Link>
 
       {/* Nav */}
-      <nav className="flex items-center gap-6">
+      <nav className="flex items-center gap-6 a">
         <NavItem icon={<RecordIcon />} label="自分の記録" to="/" />
         <NavItem icon={<ChallengeIcon />} label="チャレンジ" to="/" />
         <NavItem icon={<NoticeIcon />} label="お知らせ" to="/" />
